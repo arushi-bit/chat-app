@@ -1,4 +1,4 @@
-# Updated by Arushi
+# Initial commit
 from fastapi import FastAPI, Depends
 from sqlalchemy import text
 from sqlalchemy.orm import Session
